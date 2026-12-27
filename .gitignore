@@ -1,0 +1,5 @@
+DEPLOY.md
+tests/
+app/assets/
+app/gameHtml.js
+app/node_modules/

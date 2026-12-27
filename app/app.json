@@ -1,0 +1,6 @@
+{"expo":{"name":"包圍戰線","slug":"encircle-frontline","version":"1.0.0","orientation":"default",
+"icon":"./assets/icon.png","scheme":"encircle","userInterfaceStyle":"dark",
+"splash":{"image":"./assets/splash.png","resizeMode":"contain","backgroundColor":"#141a14"},
+"android":{"package":"com.laotuo.encircle","versionCode":1,
+"adaptiveIcon":{"foregroundImage":"./assets/adaptive-icon.png","backgroundColor":"#141a14"}},
+"plugins":[["expo-build-properties",{"android":{"kotlinVersion":"1.9.25"}}],"./plugins/withReleaseSigning"]}}
